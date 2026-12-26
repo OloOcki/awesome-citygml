@@ -587,6 +587,12 @@ to OGC CityGML 2.0 standard. Building height H was derived using the following f
 
 [[Download](https://w20.bcn.cat/cartobcn/default.aspx?lang=en)] [[Visualisation](https://geo.bcn.cat/agisportal/apps/experiencebuilder/experience/?id=b0850352771a4f648837e0cbd6968561)] [[More](https://www.barcelona.cat/geoportal/en)] 
 
+- **Barcelona** :large_orange_diamond: Barcelona 3D, about 5 x 6 km: buildings in LoD1 with floors and year of construction (GLB and GeoJSON), streets, trees, terrain and modelled monuments. Derived from the Spanish cadastre and OpenStreetMap, with an open source three.js viewer and the scripts that build it
+
+[🏠][🚗][🌲][🗻][1️⃣]
+
+[[Download](https://orbitaloop.github.io/barcelona-3d/download/)] [[Visualisation](https://orbitaloop.github.io/barcelona-3d/)] [[More](https://github.com/orbitaloop/barcelona-3d)] 
+
 ## Switzerland
 
 - **Switzerland** :large_orange_diamond: buildings for the whole Switzerland in LoD2 in various formats (CityGML available for a fee in swissBUILDINGS 2.0; and at no cost in swissBUILDINGS 3.0, whereby only several regions available). Also DEM available and other 3D related features (see More)
